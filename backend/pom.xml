@@ -26,6 +26,9 @@
   <modules>
     <module>util</module>
     <module>service-library</module>
+    <module>naming-server</module>
+    <module>bank-account</module>
+    <module>crypto-wallet</module>
   </modules>
 
   <dependencyManagement>
