@@ -137,7 +137,7 @@ public class BankAccountService {
 
     private UserDto lookupUser(String email) {
         try {
-            return usersProxy.getByEmail(email);
+            return usersProxy.getInternal(email);
         } catch (ApiException ex) {
             if (ex.getStatus() == HttpStatus.NOT_FOUND) {
                 throw new BadRequestException("No user with email " + email + " exists in users-service");

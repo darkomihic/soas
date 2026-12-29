@@ -29,6 +29,7 @@
     <module>naming-server</module>
     <module>bank-account</module>
     <module>crypto-wallet</module>
+    <module>users-service</module>
   </modules>
 
   <dependencyManagement>
